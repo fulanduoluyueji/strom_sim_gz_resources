@@ -1,6 +1,6 @@
 # strom_sim_gz_resources
 
-`strom_uav` 仿真用的 Gazebo Harmonic 资源包：RMUC 2027 竞技场模型、SDF world、
+`strom_uav` 仿真用的 Gazebo Harmonic 资源包：RMUC 2027 场地模型、SDF world、
 ROS 2 ↔ Gazebo 桥接配置和 launch 文件。机器人模型在 `strom_uav_description` 包中。
 
 ## 依赖
@@ -54,5 +54,4 @@ scripts/     spawn_model.py
 （`rmuc2027-simplified-glb-20261018/field.glb`，校验信息见
 `resource/models/rmuc2027/measurements.json`），版权归 SZ DJI Technology Co., Ltd.
 及 RoboMaster 组委会所有。**这些模型文件不适用 MIT 许可证**，使用与再分发须遵守
-RoboMaster 官方条款，官方资料见 <https://www.robomaster.com>。本项目与
-DJI / RoboMaster 官方无关联。
+RoboMaster 官方条款，官方资料见 <https://www.robomaster.com>。
