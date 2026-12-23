@@ -1,0 +1,12 @@
+world: "rmuc2027"
+
+robots:
+
+  rmuc2027:
+    - name: "strom_uav"
+      x_pose: "-12.5"
+      y_pose: "4.75"
+      z_pose: "3.0"
+      yaw: "0.0"
+
+

@@ -1,0 +1,6175 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="rmuc2027">
+    <static>true</static>
+    <pose>0 0 0 0 0 0</pose>
+    <link name="arena_link">
+      <collision name="collision_visual_000">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_000.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_001">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_001.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_002">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_002.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_003">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_003.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_004">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_004.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_005">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_005.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_006">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_006.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_007">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_007.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_008">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_008.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_009">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_009.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_010">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_010.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_011">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_011.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_012">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_012.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_013">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_013.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_014">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_014.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_015">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_015.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_016">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_016.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_017">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_017.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_018">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_018.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_019">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_019.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_020">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_020.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_021">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_021.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_022">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_022.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_023">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_023.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_024">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_024.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_025">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_025.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_026">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_026.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_027">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_027.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_028">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_028.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_029">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_029.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_030">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_030.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_031">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_031.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_032">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_032.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_033">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_033.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_034">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_034.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_035">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_035.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_036">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_036.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_037">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_037.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_038">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_038.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_039">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_039.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_040">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_040.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_041">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_041.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_042">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_042.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_043">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_043.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_044">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_044.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_045">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_045.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_046">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_046.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_047">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_047.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_048">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_048.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_049">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_049.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_050">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_050.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_051">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_051.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_052">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_052.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_053">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_053.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_054">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_054.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_055">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_055.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_056">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_056.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_057">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_057.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_058">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_058.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_059">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_059.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_060">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_060.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_061">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_061.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_062">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_062.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_063">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_063.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_064">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_064.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_065">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_065.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_066">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_066.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_067">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_067.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_068">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_068.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_069">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_069.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_070">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_070.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_071">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_071.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_072">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_072.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_073">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_073.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_074">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_074.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_075">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_075.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_076">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_076.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_077">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_077.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_078">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_078.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_079">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_079.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_080">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_080.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_081">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_081.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_082">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_082.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_083">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_083.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_084">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_084.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_085">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_085.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_086">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_086.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_087">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_087.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_088">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_088.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_089">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_089.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_090">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_090.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_091">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_091.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_092">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_092.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_093">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_093.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_094">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_094.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_095">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_095.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_096">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_096.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_097">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_097.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_098">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_098.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_099">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_099.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_100">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_100.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_101">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_101.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_102">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_102.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_103">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_103.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_104">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_104.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_105">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_105.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_106">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_106.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_107">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_107.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_108">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_108.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_109">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_109.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_110">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_110.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_111">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_111.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_112">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_112.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_113">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_113.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_114">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_114.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_115">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_115.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_116">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_116.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_117">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_117.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_118">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_118.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_119">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_119.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_120">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_120.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_122">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_122.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_123">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_123.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_124">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_124.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_125">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_125.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_126">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_126.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_127">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_127.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_128">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_128.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_129">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_129.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_130">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_130.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_131">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_131.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_132">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_132.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_133">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_133.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_134">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_134.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_135">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_135.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_136">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_136.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_137">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_137.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_138">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_138.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_139">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_139.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_140">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_140.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_141">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_141.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_142">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_142.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_143">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_143.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_144">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_144.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_145">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_145.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_146">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_146.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_147">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_147.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_148">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_148.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_149">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_149.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_150">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_150.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_151">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_151.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_152">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_152.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_153">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_153.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_154">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_154.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_155">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_155.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_156">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_156.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_157">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_157.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_158">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_158.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_159">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_159.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_160">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_160.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_161">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_161.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_162">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_162.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_163">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_163.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_164">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_164.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_165">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_165.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_166">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_166.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_167">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_167.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_168">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_168.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_169">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_169.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_170">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_170.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_171">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_171.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_172">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_172.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_173">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_173.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_174">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_174.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_175">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_175.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_176">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_176.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_177">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_177.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_178">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_178.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_179">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_179.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_180">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_180.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_181">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_181.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_182">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_182.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_183">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_183.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_184">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_184.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_185">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_185.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_186">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_186.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_187">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_187.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_188">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_188.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_189">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_189.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_190">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_190.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_191">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_191.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_192">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_192.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_193">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_193.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_194">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_194.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_195">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_195.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_196">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_196.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_197">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_197.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_198">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_198.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_199">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_199.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_200">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_200.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_201">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_201.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_202">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_202.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_203">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_203.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_204">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_204.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_205">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_205.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_206">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_206.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_207">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_207.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_208">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_208.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_209">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_209.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_210">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_210.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_211">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_211.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_212">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_212.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_213">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_213.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_214">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_214.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_215">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_215.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_216">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_216.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_217">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_217.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_218">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_218.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_219">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_219.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_220">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_220.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_221">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_221.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_222">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_222.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_223">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_223.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_224">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_224.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_225">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_225.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_226">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_226.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_227">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_227.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_228">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_228.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_229">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_229.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_230">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_230.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_231">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_231.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_232">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_232.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_233">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_233.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_234">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_234.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_235">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_235.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_236">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_236.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_237">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_237.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_238">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_238.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_239">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_239.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_240">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_240.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_241">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_241.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_242">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_242.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_243">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_243.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_244">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_244.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_245">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_245.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_246">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_246.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_247">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_247.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_248">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_248.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_249">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_249.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_250">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_250.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_251">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_251.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_252">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_252.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_253">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_253.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_254">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_254.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_255">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_255.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_256">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_256.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_257">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_257.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_258">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_258.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_259">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_259.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_260">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_260.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_261">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_261.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_262">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_262.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_263">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_263.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_264">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_264.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_265">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_265.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_266">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_266.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_267">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_267.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_268">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_268.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_269">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_269.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_270">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_270.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_271">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_271.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_272">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_272.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_273">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_273.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_274">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_274.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_275">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_275.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_276">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_276.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_277">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_277.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_278">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_278.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_279">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_279.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_280">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_280.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_281">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_281.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_282">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_282.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_283">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_283.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_284">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_284.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_285">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_285.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_286">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_286.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_287">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_287.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_288">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_288.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_289">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_289.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_290">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_290.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_291">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_291.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_292">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_292.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_293">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_293.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_294">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_294.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_295">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_295.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_296">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_296.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_297">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_297.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_298">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_298.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_299">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_299.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_300">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_300.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_301">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_301.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_302">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_302.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_303">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_303.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_304">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_304.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_305">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_305.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_306">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_306.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_307">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_307.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_308">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_308.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_309">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_309.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_310">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_310.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_311">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_311.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_312">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_312.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_313">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_313.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_314">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_314.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_315">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_315.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_316">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_316.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_317">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_317.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_318">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_318.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_319">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_319.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_320">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_320.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_321">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_321.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_322">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_322.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_323">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_323.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_324">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_324.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_325">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_325.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+      <collision name="collision_visual_wall">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_wall.stl</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    <visual name="visual_000">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_000.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.007194 0.010023 0.011645 1</ambient>
+          <diffuse>0.007194 0.010023 0.011645 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_001">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_001.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_002">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_002.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.127467 0.127467 0.127467 1</ambient>
+          <diffuse>0.127467 0.127467 0.127467 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_003">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_003.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_004">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_004.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_005">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_005.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_006">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_006.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_007">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_007.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.048157 0.230695 0.887881 1</ambient>
+          <diffuse>0.048157 0.230695 0.887881 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_008">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_008.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.406448 0.000000 0.242867 1</ambient>
+          <diffuse>0.406448 0.000000 0.242867 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_009">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_009.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.491905 0.187317 0.088982 1</ambient>
+          <diffuse>0.491905 0.187317 0.088982 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_010">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_010.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.745344 0.887881 1.000000 1</ambient>
+          <diffuse>0.745344 0.887881 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_011">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_011.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_012">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_012.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_013">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_013.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.050477 0.310437 0.354692 1</ambient>
+          <diffuse>0.050477 0.310437 0.354692 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_014">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_014.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005423 0.957321 0.005103 1</ambient>
+          <diffuse>0.005423 0.957321 0.005103 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_015">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_015.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_016">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_016.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.074233 0.074233 0.074233 1</ambient>
+          <diffuse>0.074233 0.074233 0.074233 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_017">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_017.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.127467 0.127467 0.127467 1</ambient>
+          <diffuse>0.127467 0.127467 0.127467 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_018">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_018.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.162647 0.017389 0.017389 1</ambient>
+          <diffuse>0.162647 0.017389 0.017389 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_019">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_019.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_020">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_020.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 0.887881 1</ambient>
+          <diffuse>1.000000 1.000000 0.887881 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_021">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_021.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_022">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_022.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_023">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_023.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_024">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_024.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 1.000000 1</ambient>
+          <diffuse>0.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_025">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_025.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.018258 0.002632 0.000000 1</ambient>
+          <diffuse>0.018258 0.002632 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_026">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_026.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_027">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_027.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_028">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_028.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_029">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_029.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_030">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_030.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 1.000000 1</ambient>
+          <diffuse>0.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_031">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_031.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.018258 0.002632 0.000000 1</ambient>
+          <diffuse>0.018258 0.002632 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_032">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_032.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_033">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_033.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_034">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_034.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_035">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_035.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_036">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_036.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 1.000000 1</ambient>
+          <diffuse>0.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_037">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_037.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.018258 0.002632 0.000000 1</ambient>
+          <diffuse>0.018258 0.002632 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_038">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_038.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_039">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_039.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_040">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_040.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_041">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_041.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_042">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_042.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_043">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_043.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_044">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_044.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_045">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_045.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_046">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_046.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_047">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_047.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_048">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_048.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_049">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_049.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_050">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_050.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_051">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_051.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_052">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_052.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_053">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_053.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_054">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_054.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_055">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_055.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_056">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_056.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_057">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_057.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_058">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_058.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_059">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_059.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_060">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_060.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_061">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_061.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_062">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_062.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_063">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_063.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_064">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_064.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 0.000000 1</ambient>
+          <diffuse>0.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_065">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_065.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_066">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_066.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_067">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_067.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_068">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_068.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_069">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_069.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_070">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_070.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_071">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_071.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_072">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_072.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_073">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_073.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_074">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_074.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_075">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_075.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_076">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_076.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_077">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_077.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_078">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_078.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_079">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_079.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_080">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_080.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_081">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_081.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_082">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_082.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_083">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_083.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_084">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_084.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_085">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_085.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_086">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_086.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.677479 0.785435 0.854301 1</ambient>
+          <diffuse>0.677479 0.785435 0.854301 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_087">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_087.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_088">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_088.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 0.000000 1</ambient>
+          <diffuse>0.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_089">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_089.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_090">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_090.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_091">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_091.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_092">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_092.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_093">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_093.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_094">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_094.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.009715 0.009715 0.009715 1</ambient>
+          <diffuse>0.009715 0.009715 0.009715 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_095">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_095.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.304947 0.304947 0.304947 1</ambient>
+          <diffuse>0.304947 0.304947 0.304947 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_096">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_096.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.051680 0.051680 0.051680 1</ambient>
+          <diffuse>0.051680 0.051680 0.051680 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_097">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_097.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.051680 0.051680 0.051680 1</ambient>
+          <diffuse>0.051680 0.051680 0.051680 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_098">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_098.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.051680 0.051680 0.051680 1</ambient>
+          <diffuse>0.051680 0.051680 0.051680 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_099">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_099.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.491905 0.187317 0.088982 1</ambient>
+          <diffuse>0.491905 0.187317 0.088982 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_100">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_100.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_101">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_101.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_102">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_102.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.132169 0.130775 0.368516 1</ambient>
+          <diffuse>0.132169 0.130775 0.368516 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_103">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_103.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.050477 0.310437 0.354692 1</ambient>
+          <diffuse>0.050477 0.310437 0.354692 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_104">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_104.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.318547 1.000000 0.318547 1</ambient>
+          <diffuse>0.318547 1.000000 0.318547 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_105">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_105.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.807346 0.554222 0.112805 1</ambient>
+          <diffuse>0.807346 0.554222 0.112805 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_106">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_106.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 0.000000 1</ambient>
+          <diffuse>0.000000 1.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_107">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_107.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_108">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_108.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.049723 0.049723 0.049723 1</ambient>
+          <diffuse>0.049723 0.049723 0.049723 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_109">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_109.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_110">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_110.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_111">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_111.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_112">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_112.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_113">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_113.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_114">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_114.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_115">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_115.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.318547 0.318547 0.318547 1</ambient>
+          <diffuse>0.318547 0.318547 0.318547 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_116">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_116.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_117">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_117.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_118">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_118.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.015990 0.068480 0.514921 1</ambient>
+          <diffuse>0.015990 0.068480 0.514921 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_119">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_119.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_120">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_120.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.318547 0.318547 0.318547 1</ambient>
+          <diffuse>0.318547 0.318547 0.318547 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_122">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_122.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_123">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_123.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_124">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_124.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.318547 0.318547 0.318547 1</ambient>
+          <diffuse>0.318547 0.318547 0.318547 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_125">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_125.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_126">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_126.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.147319 0.147319 0.147319 1</ambient>
+          <diffuse>0.147319 0.147319 0.147319 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_127">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_127.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.675668 0.605524 0.469647 1</ambient>
+          <diffuse>0.675668 0.605524 0.469647 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_128">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_128.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_129">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_129.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_130">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_130.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_131">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_131.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_132">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_132.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_133">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_133.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_134">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_134.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_135">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_135.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_136">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_136.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_137">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_137.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_138">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_138.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_139">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_139.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 1.000000 1</ambient>
+          <diffuse>0.000000 0.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_140">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_140.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_141">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_141.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.520965 0.520965 0.520965 1</ambient>
+          <diffuse>0.520965 0.520965 0.520965 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_142">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_142.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_143">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_143.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_144">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_144.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_145">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_145.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_146">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_146.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_147_red"><geometry><mesh><uri>meshes/bluefix/visual_147_red.stl</uri></mesh></geometry><material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual><visual name="visual_147_blue"><geometry><mesh><uri>meshes/bluefix/visual_147_blue.stl</uri></mesh></geometry><material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse><specular>0.08 0.08 0.08 1</specular></material></visual><visual name="visual_148">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_148.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_149">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_149.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_150">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_150.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_151">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_151.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_152">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_152.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_153">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_153.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_154">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_154.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_155">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_155.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_156">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_156.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_157">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_157.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_158">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_158.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_159">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_159.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_160">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_160.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_161">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_161.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_162">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_162.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_163">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_163.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_164">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_164.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_165">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_165.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_166">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_166.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_167">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_167.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_168">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_168.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_169">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_169.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_170">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_170.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_171">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_171.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_172">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_172.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_173">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_173.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 1.000000 1</ambient>
+          <diffuse>0.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_174">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_174.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000302 0.000302 0.000302 1</ambient>
+          <diffuse>0.000302 0.000302 0.000302 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_175">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_175.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_176">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_176.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_177">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_177.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_178">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_178.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_179">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_179.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_180">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_180.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 0.000000 0.000000 1</ambient>
+          <diffuse>0.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_181">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_181.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_182_red"><geometry><mesh><uri>meshes/bluefix/visual_182_red.stl</uri></mesh></geometry><material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual><visual name="visual_182_blue"><geometry><mesh><uri>meshes/bluefix/visual_182_blue.stl</uri></mesh></geometry><material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse><specular>0.08 0.08 0.08 1</specular></material></visual><visual name="visual_183">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_183.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_184">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_184.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_185">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_185.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_186">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_186.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_187">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_187.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_188">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_188.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_189">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_189.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_190">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_190.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_191">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_191.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_192">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_192.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_193">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_193.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_194">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_194.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_195">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_195.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_196">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_196.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_197">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_197.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_198">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_198.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_199">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_199.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_200">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_200.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_201">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_201.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_202">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_202.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_203">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_203.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_204">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_204.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_205">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_205.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_206">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_206.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_207">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_207.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_208">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_208.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_209">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_209.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_210">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_210.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_211">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_211.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_212">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_212.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_213">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_213.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_214">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_214.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_215">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_215.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_216">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_216.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_217">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_217.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_218">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_218.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_219">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_219.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_220">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_220.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_221">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_221.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_222">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_222.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_223">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_223.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_224">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_224.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_225">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_225.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_226">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_226.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_227">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_227.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_228">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_228.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_229">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_229.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_230">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_230.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_231">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_231.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_232">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_232.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_233">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_233.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_234">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_234.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_235">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_235.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_236">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_236.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_237">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_237.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_238">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_238.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_239">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_239.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_240">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_240.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_241">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_241.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_242">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_242.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_243">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_243.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_244">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_244.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_245">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_245.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_246">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_246.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_247">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_247.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_248">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_248.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_249">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_249.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_250">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_250.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_251">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_251.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_252">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_252.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_253">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_253.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_254">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_254.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_255">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_255.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_256">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_256.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_257">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_257.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_258">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_258.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_259">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_259.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_260">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_260.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_261">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_261.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_262">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_262.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_263">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_263.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_264">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_264.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_265">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_265.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_266">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_266.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_267">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_267.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_268">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_268.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_269">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_269.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_270">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_270.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_271">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_271.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_272">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_272.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_273">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_273.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_274">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_274.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_275">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_275.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_276">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_276.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_277">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_277.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_278">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_278.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_279">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_279.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_280">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_280.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_281">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_281.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_282">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_282.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_283">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_283.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_284">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_284.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_285">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_285.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005532 0.000310 0.310437 1</ambient>
+          <diffuse>0.005532 0.000310 0.310437 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_286">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_286.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_287">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_287.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_288">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_288.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_289">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_289.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_290">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_290.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_291">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_291.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_292">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_292.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_293">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_293.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_294">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_294.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_295">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_295.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_296">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_296.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_297_red"><geometry><mesh><uri>meshes/bluefix/visual_297_red.stl</uri></mesh></geometry><material>
+          <ambient>1.000000 0.002098 0.002098 1</ambient>
+          <diffuse>1.000000 0.002098 0.002098 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual><visual name="visual_297_blue"><geometry><mesh><uri>meshes/bluefix/visual_297_blue.stl</uri></mesh></geometry><material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse><specular>0.08 0.08 0.08 1</specular></material></visual><visual name="visual_298">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_298.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_299">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_299.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_300">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_300.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_301">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_301.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_302">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_302.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.052860 0.052860 0.052860 1</ambient>
+          <diffuse>0.052860 0.052860 0.052860 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_303">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_303.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_304">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_304.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.520965 0.520965 0.520965 1</ambient>
+          <diffuse>0.520965 0.520965 0.520965 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_305">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_305.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.577558 0.577558 0.456436 1</ambient>
+          <diffuse>0.577558 0.577558 0.456436 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_306">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_306.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_307">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_307.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_308">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_308.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000000 1.000000 1.000000 1</ambient>
+          <diffuse>0.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_309">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_309.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.000302 0.000302 0.000302 1</ambient>
+          <diffuse>0.000302 0.000302 0.000302 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_310">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_310.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.005423 0.957321 0.005103 1</ambient>
+          <diffuse>0.005423 0.957321 0.005103 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_311">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_311.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_312">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_312.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_313">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_313.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.402022 0.456436 0.545715 1</ambient>
+          <diffuse>0.402022 0.456436 0.545715 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_314_red"><geometry><mesh><uri>meshes/bluefix/visual_314_red.stl</uri></mesh></geometry><material>
+          <ambient>1.000000 0.000000 0.000000 1</ambient>
+          <diffuse>1.000000 0.000000 0.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual><visual name="visual_314_blue"><geometry><mesh><uri>meshes/bluefix/visual_314_blue.stl</uri></mesh></geometry><material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse><specular>0.08 0.08 0.08 1</specular></material></visual><visual name="visual_315">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_315.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.147319 0.147319 0.147319 1</ambient>
+          <diffuse>0.147319 0.147319 0.147319 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_316">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_316.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.050477 0.310437 0.354692 1</ambient>
+          <diffuse>0.050477 0.310437 0.354692 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_317">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_317.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.092346 0.052901 0.001471 1</ambient>
+          <diffuse>0.092346 0.052901 0.001471 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_318">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_318.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.095321 0.078185 0.022178 1</ambient>
+          <diffuse>0.095321 0.078185 0.022178 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_319">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_319.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.223414 0.132868 0.011645 1</ambient>
+          <diffuse>0.223414 0.132868 0.011645 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_320">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_320.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_321">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_321.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_322">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_322.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.033105 0.033105 0.033105 1</ambient>
+          <diffuse>0.033105 0.033105 0.033105 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_323">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_323.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.147319 0.147319 0.147319 1</ambient>
+          <diffuse>0.147319 0.147319 0.147319 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_324">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_324.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.351593 0.351593 0.351593 1</ambient>
+          <diffuse>0.351593 0.351593 0.351593 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_325">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_325.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1.000000 1.000000 1.000000 1</ambient>
+          <diffuse>1.000000 1.000000 1.000000 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      <visual name="visual_wall">
+        <geometry>
+          <mesh>
+            <uri>meshes/visual_wall.stl</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>0.007194 0.007194 0.007851 1</ambient>
+          <diffuse>0.007194 0.007194 0.007851 1</diffuse>
+          <specular>0.08 0.08 0.08 1</specular>
+        </material>
+      </visual>
+      </link>
+  </model>
+</sdf>

@@ -1,0 +1,11 @@
+# Build, install and test output
+build/
+install/
+log/
+
+# Editor / IDE state (including the large C++ browse database)
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
